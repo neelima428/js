@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!-- <img src="neelima.png" id="image" style="width:200px" >
+  <ul><li><p>I am Neelima,iam from godithippa,present iam pursuing B.tech finalier in BVC engineering college in odalarevu.</p></li></ul>
+  <ul><li><p>My certificates are iam completed my intership in machine learning.</p></li></ul> 
+  <ul><li><p>AWS academy cloud development.AWS academy cloud foundation</p></li></ul> 
+  <button type="submit"onclick="document.getElementById('imag').src='rose copy.jpg'"></button> -->
+  <input type="username" placeholder="enter your username">
+  <input type="password" placeholder="enter your passsword">
+  <button type="register">Register</button>
+  <button type="login">Login</button>
+</body>
+<script>
+  const myusername=document.getElementById("username")
+  const mypassword=document.getElementById("password")
+  const register=document.getElementById("register")
+  const login=document.getElementById("login")
+  registerBtn.onclick=() => {
+    localStorage.setItem("neelima",myusername.value)
+    localStorage.setItem=("428",mypasword.value)
+  }
+  loginbtn.onclick = () => {
+    localStorage
+  }
+let saved1=localStorage.getItem("neelima")
+let saved2=localStorage.getItem("428")
+if(myusername.value == "neelima" && mypassword.value== "428"){
+  console.log("login sucssefully")
+}
+else{
+  console.log("login failed")
+}
+
+</script>
+</html>

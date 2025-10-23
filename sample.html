@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Register Example</title>
+</head>
+<body>
+    <input type="text" id="username" placeholder="Enter username">
+    <input type="text" id="password" placeholder="Enter password">
+    <button type="button" id="registerbtn">Register</button>
+    <button type="button" id="loginbtn">Login</button>
+
+    <script>
+        const myusername = document.getElementById('username');
+        const mypassword = document.getElementById('password');
+        const registerbtn = document.getElementById('registerbtn');
+        const loginbtn = document.getElementById('loginbtn');
+
+        registerbtn.onclick = () => {
+            localStorage.setItem('username', myusername.value);
+            localStorage.setItem('password', mypassword.value);
+        };
+
+        loginbtn.onclick = () => {
+            let savedusername = localStorage.getItem('username');
+            let savedpassword = localStorage.getItem('password');
+
+            if (myusername.value === savedusername && mypassword.value === savedpassword) {
+                console.log("Login successful");
+            } else {
+                console.log("Login failed");
+            }
+        };
+    </script>
+</body>
+</html>

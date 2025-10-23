@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>Login page</h1>
+    <form onsubmit="return validateForm()">
+    <input type="text" id="username" placeholder="Enter the username"></br>
+    <p>   </p>
+    <input type="text" id="email" placeholder="Enter the email"></br>
+    <p>   </p>
+    <input type="password" id="password" placeholder="Enter the password"></br>
+    <p>   </p>
+   
+    <button type="sumbit">Login</button></br>
+    <p id="error-message"></p></br>
+    
+    </form>
+    </center>
+
+    <script>
+        function validateForm() {
+            let username = document.getElementById("username").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let password = document.getElementById("password").value.trim();
+            let errormessage = document.getElementById("error-message");
+            errormessage.innerText = "";
+            localStorage.setItem('username' , username)
+            localStorage.setItem('email' , email)
+            localStorage.setItem('password' , password)
+
+
+            if(username === "" || email === "" || password === ""){
+                errormessage.innerText = "All fileds are required"
+                return false
+            }
+
+            let emailPattern = /^22221A04[a-zA-9]+@bvcgroup\.in$/;
+            if(!email.match(emailPattern)){
+                errormessage.innerText = "Please enter a valid email!";
+                return false;
+            }
+            let uppercasePattern = /[A-Z]/;
+            if (!uppercasePattern.test(password)) {
+                errormessage.innerText = "password must be at least 1 capital letter";
+                return false;
+            }
+            alert("From submitted succesfully!")
+        }
+        
+
+    </script> 
+    
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <div class="container layout1" id="layout">
+      <img src="neelima.png">
+    <div class="text">
+  <ul><li><p>I am Neelima,iam from godithippa,present iam pursuing B.tech 4th year in BVC engineering college in odalarevu.</p></li></ul>
+  <ul><li><p>My certificates are iam completed my intership in machine learning.</p></li></ul> 
+  <ul><li><p>AWS academy cloud development.AWS academy cloud foundation</p></li></ul> 
+
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button id="layout1Btn">layout 1</button>
+    <button id="layout2Btn">layout 2</button>
+  </div>
+
+  <script>
+    const container = document.getElementById('layout');
+    const btn1 = document.getElementById('layout1Btn');
+    const btn2 = document.getElementById('layout2Btn');
+
+    btn1.addEventListener('click', () => {
+      container.classList.remove('layout2');
+      container.classList.add('layout1');
+    });
+
+    btn2.addEventListener('click', () => {
+      container.classList.remove('layout1');
+      container.classList.add('layout2');
+    });
+  </script>
+
+</body>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background: yellow;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 1000px;
+      transition: all 0.5s ease;
+    }
+
+    .container img {
+      width: 250px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .text {
+      max-width: 350px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color:aqua;
+      color: rgb(94, 87, 87);
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color:palevioletred;
+      color: white;
+    }
+
+    .layout1 {
+      flex-direction: row; 
+    }
+
+    .layout2 {
+      flex-direction: row-reverse; 
+    }
+  </style>
+</html>

@@ -1,0 +1,32 @@
+// name="neelima"
+// console.log(name);
+// touppercaseName = name.toUpperCase();
+// console.log(touppercaseName);
+// tolowercaseName = name.toLowerCase();
+// console.log(tolowercaseName);
+// firstchar = name.charAt(0);
+// console.log(firstchar);
+// lastchar = name.charAt(name.length-1);
+// console.log(lastchar);
+// lengthofstring = name.length;
+// console.log(lengthofstring);
+// includeschar = name.includes("a");
+// console.log(includeschar);
+// indexofchar = name.indexOf("v");
+// console.log(indexofchar);
+// substringname = name.substring(1,4);
+// console.log(substringname);
+// splitname = name.split("");
+// console.log(splitname);
+// trimmedname = " neelima ".trim();
+// console.log(trimmedname);
+// replacedname = name.replace("n","n");
+// console.log(replacedname);
+// repeatname = name.repeat(3);
+// console.log(repeatname);
+
+let name="BONAM VENKATA CHALAMAYYA";
+small=name,replace("B",'b');
+small=name,replace("V",'v');
+small=name,replace("C",'c');
+console.log(small);

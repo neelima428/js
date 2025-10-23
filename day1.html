@@ -1,0 +1,51 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="photo.jpeg" id="imag" style="width: 300px;">
+     <button type="button" onclick="document.getElementById('imag').src='rose copy.jpg'">4</button>
+
+</body>
+</html>  -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Click Me</button>
+    <h1>Click Event Example</h1>
+    <div id="para">
+        <p>my name is neelima iam form godithippa  my name is neelima iam form godithippa my name is neelima iam form godithippa
+            my name is neelima iam form godithippa my name is neelima iam form godithippa
+        </p>
+    </div>
+    
+</body>
+<script>
+    let btn1 = document.getElementById('btn');
+    function btn_click(){
+        document.body.style.backgroundColor = 'red';
+        document.body.style.color = 'white';
+        console.log('Button submitted');
+    }
+    btn.addEventListener('Click',btn_click);
+     let para1 = document.getEventById('para')
+    para1.addEventListener('mouseover',()=>{
+        para1.style.backgroundColor = 'green';
+        para1.style.fontsize = '2em';
+
+    }) 
+    para1.addEventListener('mouseout',()=>{
+        para1.style.backgroundColor = 'white';
+        para1.style.fontsize = '1em';
+        para1.style.color='blue';
+    })
+</script>
+</html>

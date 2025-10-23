@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<input type="text"  class="name" placeholder="enter the name">
+<button class="submit">save</button>
+</body>
+<script>
+    let myname = document.getElementsByClassName("name")[0];
+    let submit = document.getElementsByClassName("submit")[0];
+    let button = document.getElementsByTagName("button")[0];
+    button.style.backgroundColor="green";
+    submit.onclick = () => {
+        console.log('name entered:',name.value);
+        localStorage.setItem('studentname',myname.value);
+    let savedname=localStorage.getItem('studentname');
+    console.log('saved Name:',savedname);    
+  }
+
+</script>
+</html>
